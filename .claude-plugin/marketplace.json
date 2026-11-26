@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "uzaak",
-  "description": "Uzaak local plugin marketplace",
+  "name": "tiagofneon",
+  "description": "Tiago Furlanetto plugin marketplace",
   "owner": {
     "name": "Tiago Furlanetto"
   },
